@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>المقتنيات الملكية - المتحف المصري الكبير</title>
+
+  <!-- خط cairo -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css">
+  <style>
+   .close-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px; /* لو الصفحة RTL (من اليمين لليسار)، بيظهر في الركن اليمين */
+  background: rgba(0, 0, 0, 0.7);
+  color: #d4af37;
+  font-size: 30px;
+  font-weight: bold;
+  border: 2px solid #d4af37;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  line-height: 38px;
+  text-align: center;
+  cursor: pointer;
+  z-index: 9999;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  background: #d4af37;
+  color: #000;
+  transform: scale(1.1);
+}
+body.detail-page {
+  position: relative;
+  background-color: #1a1a1a;
+  background-image: url(images/imgi_9_bg-1.png); /* حط اسم صورة الخلفية هنا */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: #f5d76e;
+  font-family: 'Cairo', sans-serif;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* إضافة overlay */
+body.detail-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(26, 26, 26, 0.95); /* لون داكن مع شفافية */
+  z-index: -1; /* تحته كل حاجة */
+}
+
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      text-shadow: 0 0 5px #d4af37;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 100px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .gallery-item {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px #d4af37;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+
+      opacity: 0;
+      animation-name: fadeInUp;
+      animation-duration: 0.6s;
+      animation-fill-mode: forwards;
+      animation-timing-function: ease-out;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #ffd700;
+    }
+
+    .gallery-item:nth-child(1) {
+      animation-delay: 0.1s;
+    }
+
+    .gallery-item:nth-child(2) {
+      animation-delay: 0.3s;
+    }
+
+    .gallery-item:nth-child(3) {
+      animation-delay: 0.5s;
+    }
+
+    .gallery-item:nth-child(4) {
+      animation-delay: 0.7s;
+    }
+
+    .gallery-item:nth-child(5) {
+      animation-delay: 0.9s;
+    }
+
+    .gallery-item:nth-child(6) {
+      animation-delay: 1.1s;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 350px;
+      display: block;
+      border-bottom: 2px solid #f5d76e;
+    }
+
+    .gallery-item p {
+      margin: 10px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #fff;
+    }
+
+    .back-btn {
+      display: block;
+      max-width: 200px;
+      margin: 40px auto 0;
+      padding: 10px 20px;
+      background-color: #d4af37;
+      color: #1a1a1a;
+      font-weight: bold;
+      text-align: center;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 0 10px #d4af37;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #ffd700;
+      color: #000;
+    }
+  </style>
+</head>
+<body class="detail-page">
+<div class="close-btn" onclick="window.location.href='index.html#artifacts'">&times;</div>
+  <h1>المقتنيات الملكية</h1>
+
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="images/The_golden_mask_of_Pharaoh_Tutankhamun_inside_the_Grand_Egyptian_Museum.jpg" alt="تمثال توت عنخ آمون 1" />
+      <p>تمثال ذهبي لتوت عنخ آمون</p>
+    </div>
+    <div class="gallery-item">
+      <img src="images/tutankhamun-throne-egyptian-museum-cairo.jpg" alt="العرش الملكى" />
+      <p>العرش الملكى لتوت عنخ امون</p>
+    </div>
+    <div class="gallery-item">
+      <img src="images/5798638636734548847_121.jpg" alt="مقتنيات" />
+      <p>مقتنيات توت عنخ امون</p>
+    </div>
+    <div class="gallery-item">
+      <img src="images/5798638636734548848_121.jpg" alt="مقتنيات" />
+      <p>مجموعة مقتنيات لتوت عنخ امون</p>
+    </div>
+    <div class="gallery-item">
+      <img src="images/5798638636734548851_121.jpg" alt="قلادات" />
+      <p>مجموعه قلادات توت عنخ امون</p>
+    </div>
+    <div class="gallery-item">
+      <img src="images/5798638636734548849_121.jpg" alt="مقتنيات توت عنخ امون" />
+      <p>مقتنيات توت عنخ امون</p>
+    </div>
+  </div>
+<p style="text-align:center; margin-top: 40px; color: #f5d76e; font-size: 1.2rem; font-weight: bold; font-family: 'Cairo', sans-serif;">
+  هذه مجرد لمحة بسيطة من كنوز المتحف المصري الكبير، فهناك أكثر من مئة ألف قطعة أثرية محفوظة بداخله. زورونا لتشهدوا العظمة التاريخية عن قرب
+</p>
+
+  <a href="index.html#artifacts" class="back-btn">العودة للاثار</a>
+
+</body>
+</html>

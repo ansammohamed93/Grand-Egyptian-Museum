@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لحظة افتتاح المتحف المصري الكبير</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .close-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px; /* لو الصفحة RTL (من اليمين لليسار)، بيظهر في الركن اليمين */
+  background: rgba(0, 0, 0, 0.7);
+  color: #d4af37;
+  font-size: 30px;
+  font-weight: bold;
+  border: 2px solid #d4af37;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  line-height: 38px;
+  text-align: center;
+  cursor: pointer;
+  z-index: 9999;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  background: #d4af37;
+  color: #000;
+  transform: scale(1.1);
+}
+body {
+  position: relative;
+  background-image: url(images/imgi_9_bg-1.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #d4af37;
+  text-align: center;
+  padding-top: 100px;
+  overflow-x: hidden;
+  font-family: 'Cairo', sans-serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  z-index: -1;
+}
+
+/* ✅ حركة دخول آراء الصحف */
+.review-box {
+  background: #111;
+  border: 1px solid #d4af37;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+/* الحركة نفسها */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ⏳ تأخير زمني عشان كل واحد يدخل بعد التاني */
+.review-box:nth-child(3) { animation-delay: 0.3s; }
+.review-box:nth-child(4) { animation-delay: 0.6s; }
+.review-box:nth-child(5) { animation-delay: 0.9s; }
+.review-box:nth-child(6) { animation-delay: 1.2s; }
+.review-box:nth-child(7) { animation-delay: 1.5s; }
+.review-box:nth-child(8) { animation-delay: 1.8s; }
+.review-box:nth-child(9) { animation-delay: 2.1s; }
+.review-box:nth-child(10) { animation-delay: 2.4s; }
+.review-box:nth-child(11) { animation-delay: 2.7s; }
+.review-box:nth-child(12) { animation-delay: 3s; }
+.review-box:nth-child(13) { animation-delay: 3.3s; }
+.review-box:nth-child(14) { animation-delay: 3.6s; }
+.review-box:nth-child(15) { animation-delay: 3.9s; }
+.review-box:nth-child(16) { animation-delay: 4.2s; }
+.review-box:nth-child(17) { animation-delay: 4.5s; }
+.review-box:nth-child(18) { animation-delay: 4.8s; }
+
+.review-box strong {
+  color: #d4af37;
+  display: block;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.review-box a {
+  color: #d4af37;
+  text-decoration: underline;
+}
+
+.back-btn {
+  margin-top: 30px;
+  padding: 12px 22px;
+  color: #000;
+  background: #d4af37;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.video-wrapper {
+
+  margin: auto;
+  border: 2px solid #d4af37;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.video-container {
+  position: relative;
+  width: 100%;
+  
+  padding-top:15%; /* 16:9 */
+  padding-bottom: 15%;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+</style>
+</head>
+
+<body>
+<div class="close-btn" onclick="window.location.href='index.html'">&times;</div>
+<h1> لحظة ميلاد التاريخ من جديد</h1>
+<p style="color: #e4c281 ;margin: 20px;">حفل عالمي أبهر العالم وأعاد مجد الحضارة المصرية.</p>
+
+<div class="video-wrapper">
+   
+    <div class="video-container">
+ <div class="video-container">
+  <iframe
+    src="https://drive.google.com/file/d/1sTySDZ0FPiJah8z2kP2P5S853eWCZujM/preview"
+    allow="autoplay"
+    allowfullscreen>
+  </iframe>
+</div>
+
+</div>
+
+</div>
+
+<h2 class="mt-5" style="color:#d4af37;">آراء العالم</h2>
+
+<div style="max-width: 900px; margin: auto; padding: 20px; color: #e4c281;">
+
+
+  <div class="review-box">
+    <strong>Reuters</strong>
+    <p>"Egypt opens colossal new antiquities museum after two-decade wait."</p>
+    <a href="https://www.reuters.com/world/africa/egypt-opens-colossal-new-antiquities-museum-after-two-decade-wait-2025-11-01/" target="_blank">Read more on Reuters</a>
+  </div>
+
+  <div class="review-box">
+    <strong>Associated Press (AP)</strong>
+    <p>"The $1 billion Grand Egyptian Museum opens to the public after decades of anticipation."</p>
+    <a href="https://apnews.com/article/f5bf88997dff98cc3c3e95743ababdbd" target="_blank">Read more on AP News</a>
+  </div>
+
+
+  <div class="review-box">
+    <strong>Sky News</strong>
+    <p>"Billion-dollar Grand Egyptian Museum opens, displaying full Tutankhamun collection for first time."</p>
+    <a href="https://news.sky.com/story/billion-dollar-grand-egyptian-museum-opens-displaying-full-tutankhamun-collection-for-first-time-13461640" target="_blank">Read more on Sky News</a>
+  </div>
+
+  <div class="review-box">
+    <strong>National Geographic</strong>
+    <p>"7 priceless artifacts you won’t find at the new Grand Egyptian Museum."</p>
+    <a href="https://www.nationalgeographic.com/history/article/grand-egyptian-museum-artifacts-repatriation" target="_blank">Read more on National Geographic</a>
+  </div>
+
+
+
+  <div class="review-box">
+    <strong>Arab News</strong>
+    <p>"Grand Egyptian Museum opens its doors to the world, global dignitaries attend inauguration."</p>
+    <a href="https://www.arabnews.com/node/2620846/lifestyle" target="_blank">Read more on Arab News</a>
+  </div>
+
+  <div class="review-box">
+    <strong>CBS News</strong>
+    <p>"Grand Egyptian Museum has grand opening after 3 decades and more than $1 billion."</p>
+    <a href="https://www.cbsnews.com/news/grand-egyptian-museum-opening/" target="_blank">Read more on CBS News</a>
+  </div>
+
+  <div class="review-box">
+    <strong>Euronews</strong>
+    <p>"20 years in the making: the Grand Egyptian Museum officially opens."</p>
+    <a href="https://www.euronews.com/culture/2025/11/01/20-years-in-the-making-the-grand-egyptian-museum-officially-opens" target="_blank">Read more on Euronews</a>
+  </div>
+
+  <div class="review-box">
+    <strong>Wallpaper*</strong>
+    <p>"The Grand Egyptian Museum is now complete."</p>
+    <a href="https://www.wallpaper.com/architecture/the-grand-egyptian-museum-is-now-complete" target="_blank">Read more on Wallpaper*</a>
+  </div>
+
+  <div class="review-box">
+    <strong>Financial Times</strong>
+    <p>"Cairo’s Grand Egyptian Museum has all the makings of must-see destination."</p>
+    <a href="https://www.ft.com/content/de6aa10f-58a1-498c-89c5-ef7db70eaa6a" target="_blank">Read more on Financial Times</a>
+  </div>
+
+  <div class="review-box">
+    <strong>Le Monde</strong>
+    <p>"Egypt opens Grand Egyptian Museum, centerpiece of its tourism industry."</p>
+    <a href="https://www.lemonde.fr/en/culture/article/2025/10/31/egypt-opens-grand-museum_6746951_30.html" target="_blank">Read more on Le Monde</a>
+  </div>
+
+</div>
+
+<button class="back-btn mb-5" onclick="window.location.href='index.html'">عودة للصفحة الرئيسية</button>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
